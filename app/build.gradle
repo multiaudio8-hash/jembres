@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.multiaudio.dlmsmini'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.multiaudio.dlmsmini'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+}
